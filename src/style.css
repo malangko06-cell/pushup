@@ -28,3 +28,22 @@ html, body {
   font-size: 1.2rem;
   color: #555;
 }
+
+#hint {
+  display: none;
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: sans-serif;
+  font-size: 0.85rem;
+  color: #888;
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+
+@media (pointer: coarse) {
+  #hint {
+    display: block;
+  }
+}

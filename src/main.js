@@ -78,6 +78,9 @@ const TOUCH_SENSITIVITY = 3; // 픽셀당 프레임 변화량
 document.addEventListener('touchstart', (e) => {
   if (!isReady) return;
   lastTouchY = e.touches[0].clientY;
+  const hint = document.getElementById('hint');
+  hint.style.opacity = '0';
+  setTimeout(() => hint.style.display = 'none', 500);
   e.preventDefault();
 }, { passive: false });
 
