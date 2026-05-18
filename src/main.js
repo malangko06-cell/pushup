@@ -9,7 +9,7 @@ let usableFrameCount = 0;
 let isReady = false;
 
 async function loadGIF() {
-  const response = await fetch('/pushup.gif');
+  const response = await fetch(import.meta.env.BASE_URL + 'pushup.gif');
   const buffer = await response.arrayBuffer();
   const gif = parseGIF(buffer);
   const frames = decompressFrames(gif, true);
